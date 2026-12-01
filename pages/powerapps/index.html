@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Power Apps Solutions</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #081c2b;
+    }
+
+    body {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .app-frame {
+        position: relative;
+        width: 100vw;
+        aspect-ratio: 1745 / 800;
+        max-height: 100vh;
+        max-width: calc(100vh * 1745 / 800);
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+
+    .fondo-svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        pointer-events: none;
+        user-select: none;
+        z-index: 0;
+    }
+
+    .ShiftLog-link {
+        position: absolute;
+        top: 30.5%;
+        left: 30.85%;
+        width: 9%;
+        transform: translate(-50%, -50%) scale(1);
+        transform-origin: center center;
+        z-index: 9;
+        display: block;
+        pointer-events: auto;
+        transition: transform 0.22s ease, filter 0.22s ease, opacity 0.22s ease;
+        opacity: 0.96;
+    }
+
+    .WorkPermit-link {
+        position: absolute;
+        top: 31%;
+        left: 43.5%;
+        width: 6%;
+        transform: translate(-50%, -50%) scale(1);
+        transform-origin: center center;
+        z-index: 9;
+        display: block;
+        pointer-events: auto;
+        transition: transform 0.22s ease, filter 0.22s ease, opacity 0.22s ease;
+        opacity: 0.96;
+    }
+
+    .SpareParts-link {
+        position: absolute;
+        top: 30.5%;
+        left: 55.8%;
+        width: 6.66%;
+        transform: translate(-50%, -50%) scale(1);
+        transform-origin: center center;
+        z-index: 9;
+        display: block;
+        pointer-events: auto;
+        transition: transform 0.22s ease, filter 0.22s ease, opacity 0.22s ease;
+        opacity: 0.96;
+    }
+
+    .ShiftLog-link:hover,
+    .WorkPermit-link:hover,
+    .SpareParts-link:hover {
+        transform: translate(-50%, -50%) scale(1.08);
+        filter:
+            drop-shadow(0 0 10px rgba(0, 240, 255, 0.28))
+            drop-shadow(0 0 22px rgba(0, 240, 255, 0.18));
+        opacity: 1;
+    }
+
+    .ShiftLog-link img,
+    .WorkPermit-link img,
+    .SpareParts-link img {
+        width: 100%;
+        height: auto;
+        display: block;
+        user-select: none;
+        pointer-events: none;
+    }
+
+    .canvas {
+        position: absolute;
+        inset: 0;
+        z-index: 20;
+        pointer-events: none;
+    }
+
+    .zona {
+        position: absolute;
+        display: block;
+        background: rgba(0, 240, 255, 0.045);
+        border: 1px solid rgba(0, 240, 255, 0.18);
+        box-shadow:
+            0 0 10px rgba(0, 240, 255, 0.08),
+            inset 0 0 10px rgba(0, 240, 255, 0.05);
+        transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+        pointer-events: auto;
+        z-index: 21;
+    }
+
+    .zona:hover {
+        transform: scale(1.03);
+        background: rgba(0, 240, 255, 0.10);
+        box-shadow:
+            0 0 10px rgba(0, 240, 255, 0.18),
+            0 0 22px rgba(0, 240, 255, 0.10),
+            inset 0 0 12px rgba(0, 240, 255, 0.10);
+    }
+
+    .circulo {
+        border-radius: 50%;
+    }
+
+    .c1 {
+        top: 4%;
+        left: 3.40%;
+        width: 8%;
+        aspect-ratio: 1;
+    }
+
+    .c2 {
+        top: 4.33%;
+        left: 88.4%;
+        width: 8%;
+        aspect-ratio: 1;
+    }
+</style>
+</head>
+<body>
+
+<div class="app-frame">
+
+    <img
+        src="../../assets/img/PowerAppsBackground.svg"
+        class="fondo-svg"
+    >
+
+    <!-- SHIFT LOG -->
+    <a class="ShiftLog-link"
+       href="#portfolio-demo" data-demo="Shift Log" aria-label="Shift Log (demo)">
+        <img src="../../assets/img/ShiftLog.svg" alt="Shift Log">
+    </a>
+
+    <!-- WORK PERMIT -->
+    <a class="WorkPermit-link"
+       href="#portfolio-demo" data-demo="Work Permit" aria-label="Work Permit (demo)">
+        <img src="../../assets/img/WorkPermit.svg" alt="Work Permit">
+    </a>
+
+    <!-- SPARE PARTS -->
+    <a class="SpareParts-link"
+       href="#portfolio-demo" data-demo="Conveyors Spare Parts Searcher" aria-label="Conveyors Spare Parts Searcher (demo)">
+        <img src="../../assets/img/PBAppsConveyorsSparePartsSearcher.svg" alt="Conveyors Spare Parts Searcher">
+    </a>
+
+    <div class="canvas">
+        <a href="../../" class="zona circulo c1" aria-label="Ir al inicio"></a>
+        <a href="../../" class="zona circulo c2" aria-label="Ir al inicio"></a>
+    </div>
+
+</div>
+
+
+<style>
+  #portfolio-demo{position:fixed;inset:0;margin:auto;width:min(440px,90vw);max-width:90vw;padding:24px;border:1px solid #42b4d0;border-radius:16px;background:#10283c;color:#e0faff;font:16px/1.55 Arial,sans-serif;z-index:1000;box-shadow:0 0 30px #0009}
+  #portfolio-demo::backdrop{background:#020c17bb}
+  #portfolio-demo h2{font-size:24px;margin:8px 0 12px} #portfolio-demo p{margin:0 0 16px} #portfolio-demo small{color:#71cde1;letter-spacing:2px} #portfolio-demo button{padding:9px 16px;border:1px solid #42b4d0;border-radius:8px;background:#173c53;color:#e0faff;cursor:pointer} a:focus-visible{outline:2px solid #7df6ff;outline-offset:4px}
+</style>
+<dialog id="portfolio-demo" aria-labelledby="demo-title"><small>PORTFOLIO DEMO</small><h2 id="demo-title">Demo</h2><p>Este módulo es una demostración visual. No está conectado a sistemas corporativos ni a datos en tiempo real.</p><form method="dialog"><button autofocus>Cerrar</button></form></dialog>
+<script>
+  (()=>{const dialog=document.getElementById('portfolio-demo');document.addEventListener('click',e=>{const link=e.target.closest('[data-demo]');if(!link)return;e.preventDefault();document.getElementById('demo-title').textContent=link.dataset.demo;dialog.showModal();});})();
+</script>
+
+</body>
+</html>
